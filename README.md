@@ -203,7 +203,7 @@ I identified the performance issue and implemented backend pagination to retriev
 
 ### 📈 Contribution Activity
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Kalairichie&bg_color=0D1117&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&hide_border=true" alt="GitHub Activity Graph"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Kalairichie&theme=github-compact" alt="GitHub Activity Graph" />
 
 </div>
 
@@ -217,7 +217,7 @@ I identified the performance issue and implemented backend pagination to retriev
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Kalairichie/Kalairichie/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" width="100%"/>
+<img src="https://raw.githubusercontent.com/Kalairichie/Kalairichie/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
 
 </div>
 
