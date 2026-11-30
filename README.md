@@ -1,34 +1,31 @@
-<!-- ===================================================== -->
-<!--                  PROFILE BANNER                       -->
-<!-- ===================================================== -->
+
+<!-- ================= PROFILE BANNER ================= -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=200&section=header&text=Welcome%20to%20My%20Profile&fontSize=40&fontColor=ffffff&fontAlignY=38&animation=fadeIn" alt="Profile Banner"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:022C22,50:047857,100:10B981&height=220&section=header&text=Kalaivani%20G&fontSize=48&fontColor=FFFFFF&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20MERN%20Stack&descSize=18&descAlignY=55&animation=fadeIn" alt="Profile Banner"/>
 
-# Hey there, I'm Kalaivani! 👋
+# Hello World! I'm Kalaivani 👋
 
 ### Full Stack Developer | MERN Stack Developer
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=650&lines=Building+Modern+Web+Applications;React.js+%7C+Node.js+%7C+MongoDB;Turning+Ideas+Into+Reality;Passionate+About+Clean+UI+%26+UX;Always+Learning+%2C+Always+Growing" alt="Typing Animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=10B981&center=true&vCenter=true&width=650&lines=Building+Modern+Web+Applications;React.js+%7C+Node.js+%7C+MongoDB;Turning+Ideas+Into+Reality;Passionate+About+Clean+UI+%26+UX;Always+Learning+Always+Growing" alt="Typing Animation"/>
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=Kalairichie&label=PROFILE%20VIEWS&color=EF93C4&style=for-the-badge" alt="Profile Views"/>
-  <img src="https://img.shields.io/github/followers/Kalairichie?label=Followers&style=for-the-badge&color=F8BBD0&labelColor=1a1b27" alt="GitHub Followers"/>
-  <img src="https://img.shields.io/github/stars/Kalairichie?label=Stars&style=for-the-badge&color=FF69B4&labelColor=1a1b27" alt="GitHub Stars"/>
+  <img src="https://komarev.com/ghpvc/?username=Kalairichie&label=PROFILE%20VIEWS&color=059669&style=for-the-badge" alt="Profile Views"/>
+  <img src="https://img.shields.io/github/followers/Kalairichie?label=Followers&style=for-the-badge&color=10B981&labelColor=0D1117" alt="GitHub Followers"/>
+  <img src="https://img.shields.io/github/stars/Kalairichie?label=Stars&style=for-the-badge&color=047857&labelColor=0D1117" alt="GitHub Stars"/>
 </p>
 
-**"Code with passion. Build with purpose. Grow with curiosity."** 💗
+**Code with passion. Build with purpose. Grow with curiosity.**
 
 </div>
 
 ---
 
-<!-- ===================================================== -->
-<!--                       ABOUT ME                         -->
-<!-- ===================================================== -->
+<!-- ================= ABOUT ME ================= -->
 
-## 💗 About Me
+## 👩‍💻 About Me
 
 <table>
 <tr>
@@ -57,13 +54,15 @@ I enjoy transforming business requirements into functional, responsive, and user
 
 <td width="35%" align="center" valign="middle">
 
-<img src="https://avatars.githubusercontent.com/u/126070577?s=400&u=0381a3307d548e9dbe8ccd526da792e9feea8e0a&v=4" width="200" alt="Kalaivani's Profile Picture" style="border-radius: 50%;"/>
+<img src="https://avatars.githubusercontent.com/u/126070577?s=400&u=0381a3307d548e9dbe8ccd526da792e9feea8e0a&v=4" width="200" alt="Kalaivani's Profile Picture"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Developer-MERN%20Stack-EF93C4?style=for-the-badge" alt="MERN Developer"/>
+<img src="https://img.shields.io/badge/Developer-MERN%20Stack-059669?style=for-the-badge&labelColor=0D1117" alt="MERN Developer"/>
 
-<img src="https://img.shields.io/badge/Location-Tamil%20Nadu%2C%20India-F8BBD0?style=for-the-badge" alt="Location"/>
+<br/>
+
+<img src="https://img.shields.io/badge/Location-Tamil%20Nadu%2C%20India-10B981?style=for-the-badge&labelColor=0D1117" alt="Location"/>
 
 </td>
 </tr>
@@ -71,11 +70,27 @@ I enjoy transforming business requirements into functional, responsive, and user
 
 ---
 
-<!-- ===================================================== -->
-<!--                    WHAT I DO                           -->
-<!-- ===================================================== -->
+<!-- ================= DEVELOPER PROFILE ================= -->
 
-## 💻 What I Do
+## 🖥️ Developer Profile
+
+```javascript
+const developer = {
+    name: "Kalaivani G",
+    role: "Full Stack Developer",
+    experience: "2+ Years",
+    stack: ["React", "Node.js", "Express", "MongoDB"],
+    currentProject: "Sales Management CRM",
+    passion: "Building scalable web applications",
+    mindset: "Learn. Build. Improve. Repeat."
+};
+```
+
+---
+
+<!-- ================= WHAT I DO ================= -->
+
+## ⚡ What I Do
 
 <table>
 <tr>
@@ -91,6 +106,7 @@ I enjoy transforming business requirements into functional, responsive, and user
 - Designing user-friendly experiences.
 
 </td>
+
 <td width="50%" valign="top">
 
 ### ⚙️ Backend Development
@@ -108,9 +124,7 @@ I enjoy transforming business requirements into functional, responsive, and user
 
 ---
 
-<!-- ===================================================== -->
-<!--                    TECH STACK                           -->
-<!-- ===================================================== -->
+<!-- ================= TECH STACK ================= -->
 
 ## 🛠️ Tech Stack & Technologies
 
@@ -118,55 +132,68 @@ I enjoy transforming business requirements into functional, responsive, and user
 
 ### Frontend Development
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap&theme=light" alt="Frontend Technologies"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap&theme=dark" alt="Frontend Technologies"/>
 
 ### Backend Development
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb&theme=light" alt="Backend Technologies"/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb&theme=dark" alt="Backend Technologies"/>
 
 ### Tools & Development Environment
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma&theme=light" alt="Development Tools"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma&theme=dark" alt="Development Tools"/>
 
 ### AI-Powered Development Tools
 
 <p>
-<img src="https://img.shields.io/badge/ChatGPT-OpenAI-EF93C4?style=for-the-badge&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/Claude-Anthropic-F8BBD0?style=for-the-badge&logo=anthropic&logoColor=black"/>
-<img src="https://img.shields.io/badge/Gemini-Google-FF69B4?style=for-the-badge&logo=googlegemini&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub%20Copilot-AI%20Coding-181717?style=for-the-badge&logo=githubcopilot&logoColor=white"/>
-<img src="https://img.shields.io/badge/Cursor-AI%20Editor-EF93C4?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Replit%20AI-Development-F8BBD0?style=for-the-badge&logo=replit&logoColor=black"/>
+<img src="https://img.shields.io/badge/ChatGPT-OpenAI-059669?style=for-the-badge&logo=openai&logoColor=white&labelColor=0D1117" alt="ChatGPT"/>
+
+<img src="https://img.shields.io/badge/Claude-Anthropic-047857?style=for-the-badge&logo=anthropic&logoColor=white&labelColor=0D1117" alt="Claude"/>
+
+<img src="https://img.shields.io/badge/Gemini-Google-10B981?style=for-the-badge&logo=googlegemini&logoColor=white&labelColor=0D1117" alt="Gemini"/>
+
+<img src="https://img.shields.io/badge/GitHub%20Copilot-AI%20Coding-059669?style=for-the-badge&logo=githubcopilot&logoColor=white&labelColor=0D1117" alt="GitHub Copilot"/>
+
+<img src="https://img.shields.io/badge/Cursor-AI%20Editor-047857?style=for-the-badge&labelColor=0D1117" alt="Cursor"/>
+
+<img src="https://img.shields.io/badge/Replit%20AI-Development-10B981?style=for-the-badge&logo=replit&logoColor=white&labelColor=0D1117" alt="Replit AI"/>
 </p>
 
 </div>
 
 ---
 
-<!-- ===================================================== -->
-<!--                    FEATURED PROJECT                     -->
-<!-- ===================================================== -->
+<!-- ================= FEATURED PROJECT ================= -->
 
 ## 🚀 Featured Project
 
 <div align="center">
 
-### 🏢 Internal Sales Management CRM
+### Internal Sales Management CRM
 
-<img src="https://img.shields.io/badge/Project-Sales%20Management%20CRM-EF93C4?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Role-Sole%20Developer-FF69B4?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Project-Sales%20Management%20CRM-059669?style=for-the-badge&labelColor=0D1117" alt="Project"/>
+
+<img src="https://img.shields.io/badge/Role-Sole%20Developer-10B981?style=for-the-badge&labelColor=0D1117" alt="Role"/>
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,bootstrap&theme=dark" alt="Project Technologies"/>
 
 </div>
 
+### Project Overview
+
 A dynamic Sales Management CRM application developed to manage customer information, sales records, quotations, follow-ups, and business operations.
 
-**Technology Stack:**
-- Frontend: React.js, Bootstrap
-- Backend: Node.js, Express.js
-- Database: MongoDB
-- Integration: REST APIs
+### Technology Stack
 
-**My Responsibilities:**
+| Layer | Technologies |
+| :--- | :--- |
+| Frontend | React.js, Bootstrap |
+| Backend | Node.js, Express.js |
+| Database | MongoDB |
+| Integration | REST APIs |
+
+### My Responsibilities
 
 - Independently developed and maintained the application.
 - Created dynamic and reusable React components.
@@ -175,17 +202,19 @@ A dynamic Sales Management CRM application developed to manage customer informat
 - Implemented sales management features and workflows.
 - Improved application performance through backend pagination.
 
-**Technical Challenge:**
+### Technical Challenge & Solution
+
+**Challenge**
 
 Initially, the application loaded more than 1,000 records simultaneously, resulting in slower page loading.
+
+**Solution**
 
 I identified the performance issue and implemented backend pagination to retrieve records in smaller batches, improving loading performance and application responsiveness.
 
 ---
 
-<!-- ===================================================== -->
-<!--                  GITHUB STATISTICS                     -->
-<!-- ===================================================== -->
+<!-- ================= GITHUB STATISTICS ================= -->
 
 ## 📊 GitHub Statistics
 
@@ -193,130 +222,78 @@ I identified the performance issue and implemented backend pagination to retriev
 
 ### GitHub Overview
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Kalairichie&show_icons=true&hide_border=true&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0&bg_color=0D1117&include_all_commits=true&count_private=true" alt="GitHub Statistics"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Kalairichie&show_icons=true&hide_border=true&title_color=34D399&icon_color=10B981&text_color=E6EDF3&bg_color=0D1117" alt="GitHub Statistics"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kalairichie&layout=compact&hide_border=true&title_color=EF93C4&text_color=F8BBD0&bg_color=0D1117" alt="Most Used Languages"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kalairichie&layout=compact&hide_border=true&title_color=34D399&text_color=E6EDF3&bg_color=0D1117" alt="Most Used Languages"/>
+
+<br/><br/>
 
 ### 🔥 Contribution Streak
 
-<img width="75%" src="https://streak-stats.demolab.com?user=Kalairichie&theme=dark&hide_border=true&background=0D1117&ring=EF93C4&fire=FF69B4&currStreakLabel=F8BBD0&sideLabels=EF93C4&dates=F8BBD0&currStreakNum=FF69B4&sideNums=FF69B4" alt="GitHub Contribution Streak"/>
-
-### 📈 Contribution Activity
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Kalairichie&theme=github-compact" alt="GitHub Activity Graph" />
+<img width="75%" src="https://streak-stats.demolab.com/?user=Kalairichie&theme=dark&hide_border=true&background=0D1117&ring=10B981&fire=34D399&currStreakLabel=34D399&sideLabels=10B981&dates=8B949E&currStreakNum=E6EDF3&sideNums=E6EDF3" alt="GitHub Contribution Streak"/>
 
 </div>
 
 ---
 
-<!-- ===================================================== -->
-<!--                 CONTRIBUTION SNAKE                      -->
-<!-- ===================================================== -->
+<!-- ================= CONTRIBUTION SNAKE ================= -->
 
 ## 🐍 My Contribution Journey
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Kalairichie/Kalairichie/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kalairichie/Kalairichie/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kalairichie/Kalairichie/output/github-contribution-grid-snake.svg"/>
+  <img width="100%" src="https://raw.githubusercontent.com/Kalairichie/Kalairichie/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake"/>
+</picture>
 
 </div>
 
-<!--
-============================================================
-GITHUB CONTRIBUTION SNAKE ACTION SETUP
-============================================================
-
-Create this file:
-
-.github/workflows/snake.yml
-
-Add the following GitHub Action:
-
-name: Generate Contribution Snake
-
-on:
-  schedule:
-    - cron: "0 0 * * *"
-  workflow_dispatch:
-
-permissions:
-  contents: write
-
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-
-    steps:
-      - name: Generate Snake Animation
-        uses: Platane/snk@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-
-      - name: Deploy Snake Animation
-        uses: crazy-max/ghaction-github-pages@v4
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-SETUP:
-1. Create the workflow file in your profile repository.
-2. Enable read and write permissions under:
-   Settings → Actions → General.
-3. Open the Actions tab.
-4. Run the workflow manually.
-5. Verify that the output branch is created.
-6. Your contribution snake will update automatically.
-
-============================================================
--->
-
 ---
 
-<!-- ===================================================== -->
-<!--                     CONNECT                             -->
-<!-- ===================================================== -->
+<!-- ================= CONNECT ================= -->
 
-## 💌 Let's Connect!
+## 🤝 Let's Connect!
 
 <div align="center">
 
 I'm always interested in connecting with developers, sharing knowledge, collaborating on projects, and exploring new opportunities.
 
+<br/>
+
 <a href="https://www.linkedin.com/in/kalaivani-g-67633b251">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-059669?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" alt="LinkedIn"/>
 </a>
 
 <a href="mailto:kalaivanigovindasamy2000@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-Contact-FF69B4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+<img src="https://img.shields.io/badge/Gmail-Contact-10B981?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117" alt="Email"/>
+</a>
+
+<a href="https://github.com/Kalairichie">
+<img src="https://img.shields.io/badge/GitHub-Follow-047857?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" alt="GitHub"/>
 </a>
 
 <br/><br/>
 
-### ✨ Let's build something amazing together!
+### Let's build something amazing together!
 
 </div>
 
 ---
 
-<!-- ===================================================== -->
-<!--                       FOOTER                            -->
-<!-- ===================================================== -->
+<!-- ================= FOOTER ================= -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=130&section=footer&text=Thanks%20for%20Visiting!&fontSize=28&fontColor=ffffff&animation=fadeIn&fontAlignY=65" alt="Footer Banner"/>
-
-### 💗 Thanks for stopping by!
+### Thanks for stopping by!
 
 **If you like my work, don't forget to ⭐ my repositories!**
 
-*Building. Learning. Improving. Repeating.*
+`Building. Learning. Improving. Repeating.`
 
-**Made with ❤️ by Kalaivani**
+**Made with 💚 by Kalaivani**
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:022C22,50:047857,100:10B981&height=130&section=footer" alt="Footer Banner"/>
 
 </div>
