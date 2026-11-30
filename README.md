@@ -7,7 +7,7 @@
 
 # Hello World! I'm Kalaivani 👋
 
-### Full Stack Developer | MERN Stack Developer
+### MERN Stack Developer | React Frontend Developer
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=10B981&center=true&vCenter=true&width=650&lines=Building+Modern+Web+Applications;React.js+%7C+Node.js+%7C+MongoDB;Turning+Ideas+Into+Reality;Passionate+About+Clean+UI+%26+UX;Always+Learning+Always+Growing" alt="Typing Animation"/>
 
