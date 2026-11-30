@@ -33,7 +33,7 @@
 
 ### Hi, I'm Kalaivani!
 
-I'm a passionate **Full Stack Developer specializing in the MERN stack**, with 2+ years of professional development experience.
+I'm a passionate **Full Stack Developer specializing in the MERN stack**, with approximately 3 years of professional development experience.
 
 Currently working at **Acoustical Surfaces Industries**, where I independently develop and maintain an internal Sales Management CRM application.
 
@@ -78,13 +78,32 @@ I enjoy transforming business requirements into functional, responsive, and user
 const developer = {
     name: "Kalaivani G",
     role: "Full Stack Developer",
-    experience: "2+ Years",
+    experience: "About 3 Years",
     stack: ["React", "Node.js", "Express", "MongoDB"],
     currentProject: "Sales Management CRM",
     passion: "Building scalable web applications",
     mindset: "Learn. Build. Improve. Repeat."
 };
 ```
+
+---
+
+## 💼 Professional Experience
+
+### Web Developer | Acoustical Surfaces Industries
+**April 2024 – Present**
+
+- Build modular React.js applications and REST APIs using Node.js, Express and MongoDB.
+- Develop and maintain an internal Sales Management CRM.
+- Built and deployed a responsive public company website using React.js and Bootstrap.
+- Deploy full-stack applications using Render and Bluehost.
+
+### Graduate Engineer Trainee | Montbleu Technologies Pvt. Ltd.
+**August 2023 – January 2024**
+
+- Built the React frontend of an interview scheduling application using Material UI and REST APIs.
+- Delivered responsive, cross-browser user interfaces.
+- Collaborated with design, backend and QA teams to deliver features on schedule.
 
 ---
 
@@ -132,15 +151,19 @@ const developer = {
 
 ### Frontend Development
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap&theme=dark" alt="Frontend Technologies"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,redux,bootstrap,materialui&theme=dark" alt="Frontend Technologies"/>
 
 ### Backend Development
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb&theme=dark" alt="Backend Technologies"/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql&theme=dark" alt="Backend Technologies"/>
 
 ### Tools & Development Environment
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma&theme=dark" alt="Development Tools"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,vite&theme=dark" alt="Development Tools"/>
+
+### Additional Skills
+
+React Router · Redux Toolkit · Axios · SQL · Render · Bluehost
 
 ### AI-Powered Development Tools
 
@@ -164,7 +187,7 @@ const developer = {
 
 <!-- ================= FEATURED PROJECT ================= -->
 
-## 🚀 Featured Project
+## 🚀 Featured Projects
 
 <div align="center">
 
@@ -200,6 +223,8 @@ A dynamic Sales Management CRM application developed to manage customer informat
 - Integrated backend APIs with frontend functionality.
 - Managed MongoDB data and database operations.
 - Implemented sales management features and workflows.
+- Built enquiry-to-sale conversion and salesperson revenue dashboards used by employees and the CEO.
+- Made the CRM mobile-friendly and deployed frontend and backend independently.
 - Improved application performance through backend pagination.
 
 ### Technical Challenge & Solution
@@ -211,6 +236,39 @@ Initially, the application loaded more than 1,000 records simultaneously, result
 **Solution**
 
 I identified the performance issue and implemented backend pagination to retrieve records in smaller batches, improving loading performance and application responsiveness.
+
+---
+
+### Connect ATS (Applicant Tracking System)
+
+**Technologies:** React.js, Node.js
+
+- Built a recruitment platform that reduced time-to-hire by 30%.
+- Implemented candidate pipeline management, interview scheduling and notifications.
+- Developed a dashboard with recruitment analytics.
+
+### Corporate Website
+
+**Technologies:** React.js, Bootstrap
+
+- Built and deployed a public company website with responsive product pages.
+
+---
+
+## 🏆 Certifications
+
+| Certification | Issuing Organization | Year |
+| :--- | :--- | :---: |
+| Full Stack Web Development (MERN Stack) | Nschool Academy, Coimbatore | 2023 |
+| MERN Stack | SmartCliff, Coimbatore | 2023 |
+
+---
+
+## 🎓 Education
+
+**B.E. Electronics and Communication Engineering**  
+Tamilnadu College of Engineering  
+2018 – 2022 · Academic score: 80%
 
 ---
 
